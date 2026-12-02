@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Tue Dec  1 21:02:17 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sV -p21 -&#45;script ftp-anon,ftp-syst -n -Pn -oA evidence/04-enumeration/ftp/ftp-enumeration 192.168.138.131 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sV -p21 -&#45;script ftp-anon,ftp-syst -n -Pn -oA evidence/04-enumeration/ftp/ftp-enumeration 192.168.138.131" start="1796139137" startstr="Tue Dec  1 21:02:17 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="21"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.138.131" addrtype="ipv4"/>
+<address addr="00:0C:29:E7:0E:CF" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796139137" endtime="1796139137"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.138.131" addrtype="ipv4"/>
+<address addr="00:0C:29:E7:0E:CF" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="vsftpd" version="2.3.4" ostype="Unix" method="probed" conf="10"><cpe>cpe:/a:vsftpd:vsftpd:2.3.4</cpe></service><script id="ftp-syst" output="&#xa;  STAT: &#xa;FTP server status:&#xa;     Connected to 192.168.138.129&#xa;     Logged in as ftp&#xa;     TYPE: ASCII&#xa;     No session bandwidth limit&#xa;     Session timeout in seconds is 300&#xa;     Control connection is plain text&#xa;     Data connections will be plain text&#xa;     vsFTPd 2.3.4 - secure, fast, stable&#xa;End of status"><elem key="STAT">&#xa;FTP server status:&#xa;     Connected to 192.168.138.129&#xa;     Logged in as ftp&#xa;     TYPE: ASCII&#xa;     No session bandwidth limit&#xa;     Session timeout in seconds is 300&#xa;     Control connection is plain text&#xa;     Data connections will be plain text&#xa;     vsFTPd 2.3.4 - secure, fast, stable&#xa;End of status</elem>
+</script><script id="ftp-anon" output="Anonymous FTP login allowed (FTP code 230)"/></port>
+</ports>
+<times srtt="343" rttvar="3804" to="100000"/>
+</host>
+<runstats><finished time="1796139137" timestr="Tue Dec  1 21:02:17 2026" summary="Nmap done at Tue Dec  1 21:02:17 2026; 1 IP address (1 host up) scanned in 0.38 seconds" elapsed="0.38" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 22:40:10 2026 as: /usr/lib/nmap/nmap --privileged -sV -p139,445 --script smb-protocols,smb-security-mode,smb-os-discovery,smb2-security-mode -n -Pn -oA evidence/04-enumeration/smb/smb-enumeration 192.168.138.131
+Host: 192.168.138.131 ()	Status: Up
+Host: 192.168.138.131 ()	Ports: 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 3.0.20-Debian (workgroup: WORKGROUP)/
+# Nmap done at Tue Dec  1 22:40:21 2026 -- 1 IP address (1 host up) scanned in 11.35 seconds

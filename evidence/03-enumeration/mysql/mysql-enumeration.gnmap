@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 23:23:14 2026 as: /usr/lib/nmap/nmap --privileged -sV -p3306 --script mysql-info -n -Pn -oA evidence/04-enumeration/mysql/mysql-enumeration 192.168.138.131
+Host: 192.168.138.131 ()	Status: Up
+Host: 192.168.138.131 ()	Ports: 3306/open/tcp//mysql?///
+# Nmap done at Tue Dec  1 23:26:22 2026 -- 1 IP address (1 host up) scanned in 187.67 seconds

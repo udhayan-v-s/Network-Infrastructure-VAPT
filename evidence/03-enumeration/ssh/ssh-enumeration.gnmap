@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 21:32:31 2026 as: /usr/lib/nmap/nmap --privileged -sV -p22 --script ssh2-enum-algos,ssh-hostkey -n -Pn -oA evidence/04-enumeration/ssh/ssh-enumeration 192.168.138.131
+Host: 192.168.138.131 ()	Status: Up
+Host: 192.168.138.131 ()	Ports: 22/open/tcp//ssh//OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)/
+# Nmap done at Tue Dec  1 21:32:31 2026 -- 1 IP address (1 host up) scanned in 0.30 seconds

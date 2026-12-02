@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Tue Dec  1 21:10:13 2026 as: /usr/lib/nmap/nmap --privileged -sV -p23 --script banner -n -Pn -oA evidence/04-enumeration/telnet/telnet-enumeration 192.168.138.131
+Nmap scan report for 192.168.138.131
+Host is up (0.00060s latency).
+
+PORT   STATE SERVICE VERSION
+23/tcp open  telnet?
+MAC Address: 00:0C:29:E7:0E:CF (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 21:13:11 2026 -- 1 IP address (1 host up) scanned in 177.41 seconds

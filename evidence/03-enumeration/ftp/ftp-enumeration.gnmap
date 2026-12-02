@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Tue Dec  1 21:02:17 2026 as: /usr/lib/nmap/nmap --privileged -sV -p21 --script ftp-anon,ftp-syst -n -Pn -oA evidence/04-enumeration/ftp/ftp-enumeration 192.168.138.131
+Host: 192.168.138.131 ()	Status: Up
+Host: 192.168.138.131 ()	Ports: 21/open/tcp//ftp//vsftpd 2.3.4/
+# Nmap done at Tue Dec  1 21:02:17 2026 -- 1 IP address (1 host up) scanned in 0.38 seconds
